@@ -1,0 +1,174 @@
+{
+ "versao": "2026-12-16-743ae3",
+ "appMinimo": 2,
+ "pacotes": [
+  {
+   "id": "portugues",
+   "nome": "Português",
+   "arquivo": "pacotes/portugues.json",
+   "versao": "470d332280",
+   "videos": 163,
+   "gratis": true
+  },
+  {
+   "id": "matematica",
+   "nome": "Matemática",
+   "arquivo": "pacotes/matematica.json",
+   "versao": "96207faeb2",
+   "videos": 21,
+   "gratis": true
+  },
+  {
+   "id": "raciocinio-logico",
+   "nome": "Raciocínio Lógico",
+   "arquivo": "pacotes/raciocinio-logico.json",
+   "versao": "d72bd910fb",
+   "videos": 147,
+   "gratis": true
+  },
+  {
+   "id": "direito-constitucional",
+   "nome": "Direito Constitucional",
+   "arquivo": "pacotes/direito-constitucional.json",
+   "versao": "b3b4baba89",
+   "videos": 124,
+   "gratis": true
+  },
+  {
+   "id": "direito-administrativo",
+   "nome": "Direito Administrativo",
+   "arquivo": "pacotes/direito-administrativo.json",
+   "versao": "abf30e76de",
+   "videos": 122,
+   "gratis": true
+  },
+  {
+   "id": "direito-penal",
+   "nome": "Direito Penal",
+   "arquivo": "pacotes/direito-penal.json",
+   "versao": "84f0e76fb7",
+   "videos": 129,
+   "gratis": true
+  },
+  {
+   "id": "informatica",
+   "nome": "Informática",
+   "arquivo": "pacotes/informatica.json",
+   "versao": "48b6f030d2",
+   "videos": 129,
+   "gratis": true
+  },
+  {
+   "id": "historia",
+   "nome": "História",
+   "arquivo": "pacotes/historia.json",
+   "versao": "a57a246eef",
+   "videos": 4,
+   "gratis": true
+  },
+  {
+   "id": "geografia",
+   "nome": "Geografia",
+   "arquivo": "pacotes/geografia.json",
+   "versao": "cf97a94929",
+   "videos": 3,
+   "gratis": true
+  },
+  {
+   "id": "biologia",
+   "nome": "Biologia",
+   "arquivo": "pacotes/biologia.json",
+   "versao": "293a5ba451",
+   "videos": 4,
+   "gratis": true
+  },
+  {
+   "id": "quimica",
+   "nome": "Química",
+   "arquivo": "pacotes/quimica.json",
+   "versao": "7a519a2641",
+   "videos": 3,
+   "gratis": true
+  },
+  {
+   "id": "fisica",
+   "nome": "Física",
+   "arquivo": "pacotes/fisica.json",
+   "versao": "ad9e22bfd7",
+   "videos": 3,
+   "gratis": true
+  },
+  {
+   "id": "ingles",
+   "nome": "Inglês",
+   "arquivo": "pacotes/ingles.json",
+   "versao": "8dfd878c23",
+   "videos": 2,
+   "gratis": true
+  },
+  {
+   "id": "redacao",
+   "nome": "Redação",
+   "arquivo": "pacotes/redacao.json",
+   "versao": "09729e3c16",
+   "videos": 2,
+   "gratis": true
+  },
+  {
+   "id": "filosofia-e-sociologia",
+   "nome": "Filosofia e Sociologia",
+   "arquivo": "pacotes/filosofia-e-sociologia.json",
+   "versao": "42d10f2d23",
+   "videos": 3,
+   "gratis": true
+  },
+  {
+   "id": "literatura",
+   "nome": "Literatura",
+   "arquivo": "pacotes/literatura.json",
+   "versao": "6cc6f20acd",
+   "videos": 2,
+   "gratis": true
+  },
+  {
+   "id": "direito-processual-penal",
+   "nome": "Direito Processual Penal",
+   "arquivo": "pacotes/direito-processual-penal.json",
+   "versao": "11f4281ce2",
+   "videos": 122,
+   "gratis": true
+  },
+  {
+   "id": "estatistica",
+   "nome": "Estatística",
+   "arquivo": "pacotes/estatistica.json",
+   "versao": "0f3cae3036",
+   "videos": 15,
+   "gratis": true
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "arquivo": "pacotes/contabilidade.json",
+   "versao": "9c53233fe1",
+   "videos": 15,
+   "gratis": true
+  },
+  {
+   "id": "leis-extravagantes",
+   "nome": "Leis Extravagantes",
+   "arquivo": "pacotes/leis-extravagantes.json",
+   "versao": "44b43dc56b",
+   "videos": 105,
+   "gratis": true
+  },
+  {
+   "id": "lei-de-execucao-penal",
+   "nome": "Lei de Execução Penal",
+   "arquivo": "pacotes/lei-de-execucao-penal.json",
+   "versao": "17dca542f6",
+   "videos": 110,
+   "gratis": true
+  }
+ ]
+}
